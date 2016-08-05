@@ -69,3 +69,35 @@ Deletes the specified branch
 ```
 git branch -d [branch-name]
 ```
+
+### REFACTOR FILENAMES
+Deletes the file from the working directory and stages the deletion
+```
+git rm [file]
+```
+Removes the file from version control but preserves the file locally
+```
+git rm --cached [file]
+```
+Changes the file name and prepares it for commit
+```
+git mv [file-original] [file-renamed]
+```
+
+### SAVE FRAGMENTS
+Temporarily stores all modified tracked files
+```
+git stash
+```
+Lists all stashed changesets
+```
+git stash list
+```
+Restores the most recently stashed files
+```
+git stash pop
+```
+Discards the most recently stashed changeset
+```
+git stash drop
+```

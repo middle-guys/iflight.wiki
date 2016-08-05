@@ -1,11 +1,18 @@
 [Configure Tooling](https://github.com/middle-guys/iflight/wiki/Github-Commands#configure-tooling): Configure user information for all local repositories
+
 [Create Repositories](https://github.com/middle-guys/iflight/wiki/Github-Commands#create-repositories): Start a new repository or obtain one from an existing URL
+
 [Make Changes](https://github.com/middle-guys/iflight/wiki/Github-Commands#make-changes): Review edits and craf a commit transaction
+
 [Group Changes](https://github.com/middle-guys/iflight/wiki/Github-Commands#group-changes): Name a series of commits and combine completed efforts
+
 [Refactor Filenames](https://github.com/middle-guys/iflight/wiki/Github-Commands#refactor-filenames): Relocate and remove versioned files
 [Save Fragments](https://github.com/middle-guys/iflight/wiki/Github-Commands#save-fragments): Shelve and restore incomplete changes
+
 [Review History](https://github.com/middle-guys/iflight/wiki/Github-Commands#review-history): Browse and inspect the evolution of project files
+
 [Redo Commits](https://github.com/middle-guys/iflight/wiki/Github-Commands#redo-commits): Erase mistakes and craf replacement history
+
 [Synchronize Changes](https://github.com/middle-guys/iflight/wiki/Github-Commands#synchronize-changes): Register a repository bookmark and exchange version history
  
 ### CONFIGURE TOOLING

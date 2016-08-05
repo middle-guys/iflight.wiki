@@ -7,6 +7,7 @@
 [Group Changes](https://github.com/middle-guys/iflight/wiki/Github-Commands#group-changes): Name a series of commits and combine completed efforts
 
 [Refactor Filenames](https://github.com/middle-guys/iflight/wiki/Github-Commands#refactor-filenames): Relocate and remove versioned files
+
 [Save Fragments](https://github.com/middle-guys/iflight/wiki/Github-Commands#save-fragments): Shelve and restore incomplete changes
 
 [Review History](https://github.com/middle-guys/iflight/wiki/Github-Commands#review-history): Browse and inspect the evolution of project files

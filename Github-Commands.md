@@ -101,3 +101,49 @@ Discards the most recently stashed changeset
 ```
 git stash drop
 ```
+
+### REVIEW HISTORY
+Lists version history for the current branch
+```
+git log
+```
+Lists version history for a file, including renames
+```
+git log --follow [file]
+```
+Shows content differences between two branches
+```
+git diff [first-branch]...[second-branch]
+```
+Outputs metadata and content changes of the specified commit
+```
+git show [commit]
+```
+
+### REDO COMMITS
+Undoes all commits afer [commit], preserving changes locally
+```
+git reset [commit]
+```
+Discards all history and changes back to the specified commit
+```
+git reset --hard [commit]
+```
+
+### SYNCHRONIZE CHANGES
+Downloads all history from the repository bookmark
+```
+git fetch [bookmark]
+```
+Combines bookmark’s branch into current local branch
+```
+git merge [bookmark]/[branch]
+```
+Uploads all local branch commits to GitHub
+```
+git push [alias] [branch]
+```
+Downloads bookmark history and incorporates changes
+```
+git pull
+```

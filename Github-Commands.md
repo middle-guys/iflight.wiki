@@ -47,3 +47,25 @@ Records file snapshots permanently in version history
 ```
 git commit -m "[descriptive message]"
 ```
+
+### GROUP CHANGES
+Lists all local branches in the current repository
+```
+git branch
+```
+Creates a new branch
+```
+git branch [branch-name]
+```
+Switches to the specified branch and updates the working directory
+```
+git checkout [branch-name]
+```
+Combines the specified branch’s history into the current branch
+```
+git merge [branch]
+```
+Deletes the specified branch
+```
+git branch -d [branch-name]
+```

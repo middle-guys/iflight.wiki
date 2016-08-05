@@ -1,5 +1,5 @@
 ### FOR EACH TASK
-![iFlight workflow]()
+![iFlight workflow](http://i.imgur.com/OH3pTXY.png)
 
 #### Create issue
  * The more details in description is highly recommended. This not only helps the assignee, but also the reviewer may have a tight look on the issue, in order to closely reach the expectation.

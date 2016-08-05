@@ -1,8 +1,8 @@
 Welcome to the iflight wiki!
 
 ## Airline concepts
-https://vi.speaklanguages.com/ti%E1%BA%BFng-anh/t%E1%BB%AB-v%E1%BB%B1ng/%C4%91i-l%E1%BA%A1i-b%E1%BA%B1ng-m%C3%A1y-bay
-http://loptienganh.edu.vn/tu-vung-tieng-anh-trong-nganh-hang-khong/
+* [Link 1](https://vi.speaklanguages.com/ti%E1%BA%BFng-anh/t%E1%BB%AB-v%E1%BB%B1ng/%C4%91i-l%E1%BA%A1i-b%E1%BA%B1ng-m%C3%A1y-bay)
+* [Link 2](http://loptienganh.edu.vn/tu-vung-tieng-anh-trong-nganh-hang-khong/)
 
 ## Zenhub board
 We have 5 main pipelines

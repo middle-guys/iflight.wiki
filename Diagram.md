@@ -1,4 +1,4 @@
-![Diagram](http://i.imgur.com/7PRZAJd.png)
+![Imgur](http://i.imgur.com/Pv1ZEt1.png)
 
 ### user
 * is_admin: admin or normal user
